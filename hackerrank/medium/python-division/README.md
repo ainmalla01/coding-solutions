@@ -1,4 +1,4 @@
-# Arithmetic Operators
+# Python: Division
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -48,18 +48,16 @@ Print the two lines as described above.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-03T14:04:23.832Z  
+**Submitted:** 2026-12-03T14:06:28.185Z  
 
 ```py
 if __name__ == '__main__':
     a = int(input())
     b = int(input())
-    sum=a+b
-    sub=a-b
-    mul=a*b
-    print(sum)
-    print(sub)
-    print(mul)
+    divide_Int = a//b
+    divide_Float =a/b
+    print(divide_Int)
+    print(divide_Float)
 
 ```
 
