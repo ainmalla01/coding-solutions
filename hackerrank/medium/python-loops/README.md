@@ -1,4 +1,4 @@
-# Python: Division
+# Loops
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -40,16 +40,16 @@ Print $n$ lines, one corresponding to each $i$.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-03T14:07:41.028Z  
+**Submitted:** 2026-12-05T03:13:34.764Z  
 
 ```py
 if __name__ == '__main__':
-    a = int(input())
-    b = int(input())
-    divide_Int = a//b
-    divide_Float =a/b
-    print(divide_Int)
-    print(divide_Float)
+    n = int(input())
+    for i in range(0,n):
+        sq_mul = i*i
+        print(sq_mul)
+                
+        
 
 ```
 
