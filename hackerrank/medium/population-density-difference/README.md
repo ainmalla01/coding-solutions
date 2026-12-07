@@ -1,4 +1,4 @@
-# Population Density Difference
+# Japan Population
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Medium-yellow)
 
@@ -23,11 +23,12 @@ The **CITY** table is described as follows:
 **Language:** SQL  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-07T09:55:19.860Z  
+**Submitted:** 2026-12-07T09:54:38.192Z  
 
 ```sql
-SELECT MAX(POPULATION) - MIN(POPULATION)
-FROM CITY;
+SELECT SUM(POPULATION)
+FROM CITY
+WHERE COUNTRYCODE = 'JPN';
 
 ```
 
